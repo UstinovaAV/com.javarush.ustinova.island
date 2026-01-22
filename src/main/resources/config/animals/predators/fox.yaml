@@ -1,0 +1,7 @@
+name: fox
+icon: 🦊
+maxWeight: 8.0
+maxAmount: 30
+maxSpeed: 2
+maxFood: 2.0
+startCount: 20

@@ -1,0 +1,7 @@
+name: buffalo
+icon: 🐃
+maxWeight: 700.0
+maxAmount: 10
+maxSpeed: 3
+maxFood: 100.0
+startCount: 5

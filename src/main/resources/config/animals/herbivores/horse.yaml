@@ -1,0 +1,7 @@
+name: horse
+icon: 🐎
+maxWeight: 400.0
+maxAmount: 20
+maxSpeed: 4
+maxFood: 60.0
+startCount: 30

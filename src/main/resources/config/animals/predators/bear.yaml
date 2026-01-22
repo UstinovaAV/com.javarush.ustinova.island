@@ -1,0 +1,7 @@
+name: bear
+icon: 🐻
+maxWeight: 500.0
+maxAmount: 5
+maxSpeed: 2
+maxFood: 80.0
+startCount: 3

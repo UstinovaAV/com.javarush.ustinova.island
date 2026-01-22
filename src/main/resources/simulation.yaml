@@ -1,0 +1,8 @@
+island:
+  width: 100
+  height: 20
+  initialPlantsPerCell: 50
+
+simulation:
+  tickDurationMs: 500
+  maxThreads: 4

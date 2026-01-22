@@ -1,0 +1,7 @@
+name: goat
+icon: 🐐
+maxWeight: 60.0
+maxAmount: 140
+maxSpeed: 3
+maxFood: 10.0
+startCount: 40
